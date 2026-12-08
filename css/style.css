@@ -1,0 +1,96 @@
+:root {
+    --mh-bg: #0b0c10;
+    --mh-card: #14161f;
+    --mh-card-hover: #1b1e2b;
+    --mh-text: #f3f4f6;
+    --mh-muted: #9ca3af;
+    --mh-pink: #ff007a;
+    --mh-purple: #a855f7;
+    --mh-cyan: #6e0577;
+    --mh-border: rgba(255, 255, 255, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--mh-bg);
+    color: var(--mh-text);
+    font-family:  sans-serif;
+    overflow-x: hidden;
+}
+
+.mh-navbar {
+    background: rgba(11, 12, 16, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--mh-border);
+}
+
+.mh-brand {
+    font-size: 1.5rem;
+    font-weight: 900;
+    background: linear-gradient(90deg, #ffffff, var(--mh-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.mh-navbar .nav-link {
+    color: var(--mh-muted);
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.mh-navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+.mh-btn {
+    background: linear-gradient(135deg, var(--mh-pink), var(--mh-purple));
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 12px 24px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mh-btn:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 0, 122, 0.4);
+}
+
+.mh-section {
+    padding: 80px 0;
+}
+
+.mh-card {
+    background-color: var(--mh-card);
+    border: 1px solid var(--mh-border);
+    border-radius: 16px;
+    color: var(--mh-text);
+    transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.mh-card:hover {
+    background-color: var(--mh-card-hover);
+    border-color: rgba(85, 224, 246, 0.35);
+    transform: translateY(-4px);
+}
+
+.mh-muted {
+    color: var(--mh-muted);
+}
+
+.mh-price {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--mh-cyan);
+}
+
+.mh-banner {
+    background: transparent;
+    border: none;
+    padding-top: 12px;
+}
